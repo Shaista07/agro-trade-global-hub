@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "APMC Azadpur maximum wholesale rates (base for tier margins)",
   "prices": {
     "potato": {
-      "price": 20,
+      "price": 18,
       "available": true
     },
     "onion": {
-      "price": 46,
+      "price": 62,
       "available": true
     },
     "tomato": {
@@ -15,63 +15,63 @@
       "available": true
     },
     "ginger": {
-      "price": 160,
+      "price": 60,
       "available": true
     },
     "okra": {
-      "price": 22,
+      "price": 60,
       "available": true
     },
     "bottle-gourd": {
-      "price": 12,
+      "price": 20,
       "available": true
     },
     "brinjal": {
-      "price": 30,
+      "price": 25,
       "available": true
     },
     "cauliflower": {
-      "price": 40,
+      "price": 15,
       "available": true
     },
     "cabbage": {
-      "price": 16,
+      "price": 14,
       "available": true
     },
     "green-peas": {
-      "price": 120,
+      "price": 40,
       "available": true
     },
     "spinach": {
-      "price": 30,
+      "price": 15,
       "available": true
     },
     "lemon": {
-      "price": 110,
+      "price": 50,
       "available": true
     },
     "cucumber": {
-      "price": 40,
+      "price": 30,
       "available": true
     },
     "capsicum": {
-      "price": 45,
+      "price": 25,
       "available": true
     },
     "pumpkin": {
-      "price": 14,
+      "price": 12,
       "available": true
     },
     "french-beans": {
-      "price": 40,
+      "price": 20,
       "available": true
     },
     "radish": {
-      "price": 14,
+      "price": 12,
       "available": true
     },
     "ridge-gourd": {
-      "price": 22,
+      "price": 40,
       "available": true
     },
     "banana": {
@@ -79,27 +79,27 @@
       "available": true
     },
     "apple": {
-      "price": 200,
+      "price": 180,
       "available": true
     },
     "papaya": {
-      "price": 25,
+      "price": 22,
       "available": true
     },
     "orange": {
-      "price": 38,
+      "price": 43,
       "available": true
     },
     "guava": {
-      "price": 110,
+      "price": 90,
       "available": true
     },
     "watermelon": {
-      "price": 25,
+      "price": 20,
       "available": true
     },
     "pineapple": {
-      "price": 70,
+      "price": 50,
       "available": true
     }
   }
