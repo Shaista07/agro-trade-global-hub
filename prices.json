@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "APMC Azadpur maximum wholesale rates (base for tier margins)",
   "prices": {
     "potato": {
@@ -39,7 +39,7 @@
       "available": true
     },
     "green-peas": {
-      "price": 40,
+      "price": 25,
       "available": true
     },
     "spinach": {
@@ -63,7 +63,7 @@
       "available": true
     },
     "french-beans": {
-      "price": 20,
+      "price": 35,
       "available": true
     },
     "radish": {
