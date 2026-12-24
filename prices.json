@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "APMC Azadpur maximum wholesale rates (base for tier margins)",
   "prices": {
     "potato": {
@@ -83,7 +83,7 @@
       "available": true
     },
     "papaya": {
-      "price": 22,
+      "price": 15,
       "available": true
     },
     "orange": {
