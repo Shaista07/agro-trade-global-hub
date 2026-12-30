@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "APMC Azadpur maximum wholesale rates (base for tier margins)",
   "prices": {
     "potato": {
-      "price": 18,
+      "price": 12,
       "available": true
     },
     "onion": {
-      "price": 30,
+      "price": 28,
       "available": true
     },
     "tomato": {
@@ -19,7 +19,7 @@
       "available": true
     },
     "okra": {
-      "price": 60,
+      "price": 45,
       "available": true
     },
     "bottle-gourd": {
@@ -39,7 +39,7 @@
       "available": true
     },
     "green-peas": {
-      "price": 25,
+      "price": 35,
       "available": true
     },
     "spinach": {
@@ -47,7 +47,7 @@
       "available": true
     },
     "lemon": {
-      "price": 50,
+      "price": 45,
       "available": true
     },
     "cucumber": {
@@ -63,7 +63,7 @@
       "available": true
     },
     "french-beans": {
-      "price": 35,
+      "price": 45,
       "available": true
     },
     "radish": {
@@ -91,15 +91,15 @@
       "available": true
     },
     "guava": {
-      "price": 100,
+      "price": 110,
       "available": true
     },
     "watermelon": {
-      "price": 17,
+      "price": 14,
       "available": true
     },
     "pineapple": {
-      "price": 45,
+      "price": 50,
       "available": true
     }
   }
