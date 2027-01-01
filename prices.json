@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "APMC Azadpur maximum wholesale rates (base for tier margins)",
   "prices": {
     "potato": {
@@ -31,7 +31,7 @@
       "available": true
     },
     "cauliflower": {
-      "price": 15,
+      "price": 20,
       "available": true
     },
     "cabbage": {
@@ -83,7 +83,7 @@
       "available": true
     },
     "papaya": {
-      "price": 15,
+      "price": 18,
       "available": true
     },
     "orange": {
@@ -91,7 +91,7 @@
       "available": true
     },
     "guava": {
-      "price": 110,
+      "price": 100,
       "available": true
     },
     "watermelon": {
@@ -99,7 +99,7 @@
       "available": true
     },
     "pineapple": {
-      "price": 50,
+      "price": 55,
       "available": true
     }
   }
